@@ -214,6 +214,7 @@ READERS = {
         # what product-prepare prints on stderr, once, while it waits for a trial: the trial's id, for a caller that
         # is interrupted
         "_trial_runs": "people",
+        "_trial_trace_warning": "people",  # what product-prepare prints when the ready trial could not be traced
         # cli_workflow.py: next_step of the answer of the bind_understanding tool (mcp_server.bind_understanding
         # returns it)
         "bind_understanding_artifacts": "host next step",
